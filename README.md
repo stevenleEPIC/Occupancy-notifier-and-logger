@@ -15,7 +15,7 @@ This project brings Python and Raspberry Pi to create a motion sensor that will 
 - (1) keystudio digital button
 
 ## Wiring your Circuits
-You'll want to do all of your wiring on your breadboard first, then extend the length of the wire as needed.
+You'll want to do all of your wiring on your breadboard first, then extend the length of the wire of your circuit as needed.
 ### HC-SR501 PIR Sensor
 ![HC-SR501 PIR Layout](https://github.com/stevenleEPIC/Occupancy-notifier-and-logger/blob/main/PIR%20pinout.png)
 
@@ -38,7 +38,7 @@ You'll want to do all of your wiring on your breadboard first, then extend the l
 - S -> GPIO 12
 - G -> GND
 # How to install and run the program
-Create a program called `notify.py`, then copy and paste the code into the file:
+Create a program called `notify.py`, then copy and paste the code into the file. You will need to edit the `TODO`s
 ```python
 # all module imports
 import subprocess
@@ -48,7 +48,7 @@ from signal import pause
 from gpiozero import MotionSensor, PWMLED, Button 
 
 mode=1 # TODO: your default mode on first startup [1-3]
-remote=True # TODO: True = remote & local notifcation, False = local notification only
+remote=False # TODO: True = remote & local notifcation, False = local notification only
 mac_user = "{username}" # TODO: change {user} to your macbook's username
 mac_host = "{hostname}" # TODO: change {host} to your macbook's hostname
 
@@ -189,15 +189,15 @@ ssh-keygen -t ed25519 -C {user}@{hostname}
 On your code of your Raspberry Pi, change the the following variables as shown below, 
 
 ```python
-remote=True
-mac_user={username} # username of your macbook
-mac_host={hostname} # hostname of your macbook
+remote=False # TODO: True = remote & local notifcation, False = local notification only
+mac_user = "{username}" # TODO: change {user} to your macbook's username
+mac_host = "{hostname}" # TODO: change {host} to your macbook's hostname
 ```
 
 
 ## Schedule a cron job
 To setup the program when the Pi starts up, the cron job needs to be scheduled.
-In the terminal of your Pi run these following commands to open the crontab for editing
+In the terminal of your Pi run these following commands to open the crontab for editing.
 ```
 crontab -e
 ```
@@ -207,7 +207,7 @@ scroll all the way to the bottom of the text file and paste the following comman
 ```
 
 ## What does the code do?
-The code starts by logging power failure in csv file and lighting up all of the RGBs for a few seconds, then it will wait for input signal from a button for motion trigger.
+At the start, the code starts by logging power failure in csv file and lighting up all of the RGBs for a few seconds, then it will wait for input signal from a button for motion trigger.
 - button: this is your mode selector between modes 1-3
 - motion sensor: this will trigger under these following modes:
     - off(mode 1): only blinks green once when a motion detector is triggered
@@ -218,7 +218,7 @@ The code will continously keep waiting for the motion signal.
 # Helpful Resources
 
 ## Demonstration
-
+[Demonstration]()
 ## Sources
 - https://docs.python.org/3/library/datetime.html#time-objects
 - https://gpiozero.readthedocs.io/en/stable/recipes.html#motion-sensor
