@@ -17,14 +17,14 @@ This project brings Python and Raspberry Pi to create a motion sensor that will 
 ## Wiring your Circuits
 You'll want to do all of your wiring on your breadboard first, then extend the length of the wire as needed.
 ### HC-SR501 PIR Sensor
-![HC-SR501 PIR Layout](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIDc2tu6u0T7_7jJ1gvWvLJpmD0ajijG4u2iL2O8j9LBnQsjGGUsSryVQ&s=10)
+![HC-SR501 PIR Layout](https://github.com/stevenleEPIC/Occupancy-notifier-and-logger/blob/main/PIR%20pinout.png)
 
 [Original Image Source](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIDc2tu6u0T7_7jJ1gvWvLJpmD0ajijG4u2iL2O8j9LBnQsjGGUsSryVQ&s=10)
 - GND -> GND
 - OUT -> GPIO 18
 - VCC -> 5V
 ### RGB LED
-![RGB LED Layout](https://projects.arduinocontent.cc/a402677b-ba8b-4441-a052-cda5b140852b.png)
+![RGB LED Layout](https://github.com/stevenleEPIC/Occupancy-notifier-and-logger/blob/main/RGB%20pinout.png)
 
 [Original Image Source](https://projects.arduinocontent.cc/a402677b-ba8b-4441-a052-cda5b140852b.png)
 - RED -> GPIO 16
@@ -32,7 +32,7 @@ You'll want to do all of your wiring on your breadboard first, then extend the l
 - BLUE -> GPIO 21
 - Anthode/Cathode -> GND
 ### Keystudio Digital Button
-![Keystudio Digital Button Pinout](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtQU_T-0uAc4_TL0CqnjQAfCbv6t5RroNlT1Kv-4a4Qg&s=10)
+![Keystudio Digital Button Pinout](https://github.com/stevenleEPIC/Occupancy-notifier-and-logger/blob/main/button%20pinout.png)
 
 [Original Image Source](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtQU_T-0uAc4_TL0CqnjQAfCbv6t5RroNlT1Kv-4a4Qg&s=10)
 - S -> GPIO 12
