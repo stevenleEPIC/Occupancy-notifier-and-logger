@@ -218,7 +218,7 @@ The code will continously keep waiting for the motion signal.
 # Helpful Resources
 
 ## Demonstration
-![Demonstration](https://github.com/stevenleEPIC/Occupancy-notifier-and-logger/blob/main/Demonstration.mp4)
+![Demonstration](https://github.com/stevenleEPIC/Occupancy-notifier-and-logger/blob/main/Demonstration.gif)
 ## Sources
 - https://docs.python.org/3/library/datetime.html#time-objects
 - https://gpiozero.readthedocs.io/en/stable/recipes.html#motion-sensor
